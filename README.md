@@ -62,3 +62,4 @@ Set up two or three prompt templates on day one, one for summarising and one for
 Mentat AI is a third-party desktop application for Windows. Model providers, availability, and cost of individual models are governed by their respective vendors. Trademarks belong to their owners.
 
 <!-- m:3dd93a918b -->
+
